@@ -2,9 +2,10 @@
 $pageTitle = 'Tarefas';
 $status = $_GET['status'] ?? '';
 $sql = 'SELECT * FROM tarefas';
-if ($status !== '') {
-    $sql .= " WHERE status='Pendente'";
+if($status!==''){
+    $sql.=" WHERE status='$status'";
 }
+
 $sql .= ' ORDER BY prazo';
 $tarefas = $pdo->query($sql)->fetchAll();
 require '../includes/header.php'; ?>
