@@ -19,7 +19,7 @@ require '../includes/header.php'; ?>
         <div class="field"><label>Filtrar por status</label><select name="status">
                 <option value="">Todos</option><?php foreach (['Pendente', 'Em andamento', 'Concluída'] as $s): ?>
                     <option <?= $status === $s ? 'selected' : '' ?>><?= $s ?></option><?php endforeach; ?>
-            </select></div><button class="btn gray">Filtrar</button> </select>
+            </select></div><button class="btn gray">Filtrar</button> 
     </form>
     <div class="scroll">
         <table>
